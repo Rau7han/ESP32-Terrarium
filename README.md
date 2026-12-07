@@ -5,7 +5,7 @@
 <p align="center">
   <img src="images/hardware/thumbnail.jpg" alt="Smart Terrarium" width="600"/>
 </p>
-
+w
 ---
 
 ## 📖 What Is This?
